@@ -40,4 +40,4 @@ No vendored third-party source or embedded media was identified in the reviewed 
 
 The GPL-3.0-or-later software license excludes the character artwork and preview media unless expressly stated otherwise. No separate reuse license or exclusive rights in AI-generated elements are asserted here.
 
-The Power Mode armor draws on Iron Man’s nanotechnology armor. Third-party rights remain with their respective holders. The armored preview is held separately for redistribution review. No film footage, soundtrack or promotional artwork is included.
+The Power Mode armor draws on Iron Man’s nanotechnology armor. Third-party rights remain with their respective holders. The [Power Mode preview](assets/previews/power-mode.gif) combines the activation and return sequences from the project's own Motion Studio V2 recording. It illustrates scripted animation cues. Its inclusion grants no rights to third-party designs and implies no affiliation with or endorsement by Marvel or Disney. No film footage, soundtrack or promotional artwork is included.

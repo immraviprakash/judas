@@ -33,6 +33,12 @@ Ambiguous tabs, a focus change or physical input can interrupt a task. Websites 
 >
 > **JUDAS:** Power Mode activated, Sir.
 
+<p align="center">
+  <img src="assets/previews/power-mode.gif"
+       width="320"
+       alt="JUDAS Power Mode armor transformation">
+</p>
+
 Inspired by Iron Man's nanotechnology armor, Power Mode transforms JUDAS from his everyday hoodie into an armored companion. Saying “Back to normal” reverses the transformation.
 
 Power Mode changes the character's appearance while preserving the assistant's existing Windows permissions.

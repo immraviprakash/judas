@@ -4,7 +4,7 @@ The [file manifest](config/character.json) binds every required private file to 
 
 ## In the source tree
 
-- [README animation](assets/previews/judas.gif) for display only. This separate preview is excluded from the 85 runtime files and the GPL grant.
+- [Normal gestures](assets/previews/judas.gif) and [Power Mode](assets/previews/power-mode.gif) are silent display previews from JUDAS Motion Studio V2. Both are separate from the 85 runtime files and excluded from the software license. See [README media](THIRD_PARTY_NOTICES.md#readme-media).
 
 - Python adapter in src/bridge.py and UI event mapping in src/main.py
 - Scenes, rig, expressions, choreography, material programs, tests and engine settings in character/
