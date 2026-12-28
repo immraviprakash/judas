@@ -94,3 +94,8 @@ dist/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Only the approved README animation may appear in the preview folder
+*.gif
+/assets/previews/*
+!/assets/previews/judas.gif

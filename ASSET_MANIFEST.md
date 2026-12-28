@@ -4,6 +4,8 @@ The [file manifest](config/character.json) binds every required private file to 
 
 ## In the source tree
 
+- [README animation](assets/previews/judas.gif) for display only. This separate preview is excluded from the 85 runtime files and the GPL grant.
+
 - Python adapter in src/bridge.py and UI event mapping in src/main.py
 - Scenes, rig, expressions, choreography, material programs, tests and engine settings in character/
 - `assembly.gdshaderinc`, `cloth.gdshader`, `director.gd`, `face.gdshader`, `harness.gd`, `limbs.gd`, `live.gd`, `live.tscn`, `measure.gd`, `phrases.json`, `plate.gdshader`, `project.godot`, `puppet.gd`, `sequences.gd`, `shell.gdshader`, `studio.gd`, `studio.tscn`, `surface.gdshader`, `verify.gd`

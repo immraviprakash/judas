@@ -32,4 +32,12 @@ No vendored third-party source or embedded media was identified in the reviewed 
 | [Whisper small conversion](https://huggingface.co/Systran/faster-whisper-small) | Model card declares MIT. Keep model and tokenizer notices with any future copy. |
 | [WeSpeaker ResNet34 LM](https://huggingface.co/hbredin/wespeaker-voxceleb-resnet34-LM) | Checkpoint card declares Apache-2.0. No grant for the underlying VoxCeleb dataset or personal speaker profiles is implied. |
 | [Ryan medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ryan/medium/MODEL_CARD) | The repository label is MIT. The voice card lists the [RyanSpeech dataset](https://www.kaggle.com/datasets/roholazandie/ryanspeech) as [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Neither the engine license nor that dataset statement alone settles the terms for weights, generated speech or commercial use. Obtain clarification before sharing those assets. |
-| Character designs, animation artwork, sound and references | Private and excluded. Rights to reference-derived designs and recordings remain unverified. No preview, texture pack or third-party film clip is supplied. |
+| Character artwork, animation and sound | The JUDAS character was developed for this project. The runtime pack, editable art, source recordings and external references are excluded from this distribution. |
+
+## README media
+
+[The JUDAS preview](assets/previews/judas.gif) is a silent excerpt from the JUDAS Motion Studio V2 normal gestures recording. Its scripted cues demonstrate listening, thinking, speech and a success gesture. The project owner directed the character’s appearance and personality through written descriptions, AI-assisted image generation, iterative references and custom animation work.
+
+The GPL-3.0-or-later software license excludes the character artwork and preview media unless expressly stated otherwise. No separate reuse license or exclusive rights in AI-generated elements are asserted here.
+
+The Power Mode armor draws on Iron Man’s nanotechnology armor. Third-party rights remain with their respective holders. The armored preview is held separately for redistribution review. No film footage, soundtrack or promotional artwork is included.
