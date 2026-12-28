@@ -1,0 +1,34 @@
+[
+  {
+    "name": "lfm2.5:8b-a1b-q4_K_M",
+    "format": "Q4_K_M",
+    "required": false,
+    "source": "https://ollama.com/library/lfm2.5:8b-a1b-q4_K_M",
+    "manifestSHA256": "9cf756159fc2f3b9128c6a3f544ec90c5e9b8afdbb4179a57b8aea9de589cfb2",
+    "layerBytes": 5156075754
+  },
+  {
+    "name": "nemotron-3-nano:4b-q4_K_M",
+    "format": "Q4_K_M",
+    "required": false,
+    "source": "https://ollama.com/library/nemotron-3-nano:4b-q4_K_M",
+    "manifestSHA256": "6cc467f054393a55e98a74098abde0c762ffb6d1d8cd64becf30458f38886197",
+    "layerBytes": 2837597357
+  },
+  {
+    "name": "qwen3.5:9b-q4_K_M",
+    "format": "Q4_K_M",
+    "required": false,
+    "source": "https://ollama.com/library/qwen3.5:9b-q4_K_M",
+    "manifestSHA256": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "layerBytes": 6550826461
+  },
+  {
+    "name": "qwen3.5:2b-q4_K_M",
+    "format": "Q4_K_M",
+    "required": false,
+    "source": "https://ollama.com/library/qwen3.5:2b-q4_K_M",
+    "manifestSHA256": "1e2d21a4f03ab9e4a9c1976a4b7e88f21de61d65f2c5485d8fde8942be73f1e7",
+    "layerBytes": 1945782269
+  }
+]

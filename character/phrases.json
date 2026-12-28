@@ -1,0 +1,25 @@
+{
+  "power.requested": [
+    "JUDAS, give me some juice.",
+    "JUDAS, give some juice.",
+    "JUDAS, power up.",
+    "JUDAS, activate Power Mode."
+  ],
+  "power.deactivated": [
+    "JUDAS, stand down.",
+    "JUDAS, power down.",
+    "JUDAS, back to normal.",
+    "Turn off Power Mode.",
+    "Turn off the Power Mode.",
+    "JUDAS, turn off Power Mode.",
+    "JUDAS, turn off the Power Mode.",
+    "JUDAS turn off Power Mode.",
+    "JUDAS turn off the Power Mode.",
+    "Power Mode off."
+  ],
+  "helmet.call": [
+    "JUDAS?",
+    "Hey JUDAS",
+    "Hey, JUDAS"
+  ]
+}

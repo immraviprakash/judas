@@ -1,0 +1,124 @@
+{
+  "ollama": {
+    "name": "qwen3.5:4b-q4_K_M",
+    "format": "GGUF Q4_K_M + vision projector",
+    "source": "https://ollama.com/library/qwen3.5:4b-q4_K_M",
+    "sha256": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "installed_wrapper": "0bfd9b30a103a15f8293afaf1846a5073890afad5248553f3ea978626372c586",
+    "bytes": 3324173934,
+    "manifest": {
+      "schemaVersion": 2,
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "config": {
+        "mediaType": "application/vnd.docker.container.image.v1+json",
+        "digest": "sha256:788a4d94bc3f431ac0cd067005be4b838a09330427962952420b05d10ecf84db",
+        "size": 177
+      },
+      "layers": [
+        {
+          "mediaType": "application/vnd.ollama.image.projector",
+          "digest": "sha256:e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60",
+          "size": 675569120,
+          "from": "mmproj.gguf"
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.model",
+          "digest": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+          "size": 2648593216,
+          "from": "model.gguf"
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.template",
+          "digest": "sha256:b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.license",
+          "digest": "sha256:50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+          "size": 11343
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.params",
+          "digest": "sha256:9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff",
+          "size": 65
+        }
+      ],
+      "runner": "llamacpp",
+      "format": "gguf"
+    }
+  },
+  "files": [
+    {
+      "name": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "format": "CTranslate2 small, int8 at runtime",
+      "path": "whisper/config.json",
+      "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+      "bytes": 2370,
+      "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+    },
+    {
+      "name": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "format": "CTranslate2 small, int8 at runtime",
+      "path": "whisper/model.bin",
+      "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+      "bytes": 483546902,
+      "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+    },
+    {
+      "name": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "format": "CTranslate2 small, int8 at runtime",
+      "path": "whisper/tokenizer.json",
+      "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+      "bytes": 2203239,
+      "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+    },
+    {
+      "name": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "format": "CTranslate2 small, int8 at runtime",
+      "path": "whisper/vocabulary.txt",
+      "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+      "bytes": 459861,
+      "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    },
+    {
+      "name": "hbredin/wespeaker-voxceleb-resnet34-LM",
+      "revision": "0ae88dcaf48cacdf741275d6d1a8101f45eee220",
+      "format": "ONNX ResNet34 LM",
+      "path": "speaker-embedding.onnx",
+      "url": "https://huggingface.co/hbredin/wespeaker-voxceleb-resnet34-LM/resolve/0ae88dcaf48cacdf741275d6d1a8101f45eee220/speaker-embedding.onnx",
+      "bytes": 26530309,
+      "sha256": "7bb2f06e9df17cdf1ef14ee8a15ab08ed28e8d0ef5054ee135741560df2ec068"
+    },
+    {
+      "name": "rhasspy/piper-voices",
+      "revision": "6992629d6fdfcf57cbf19cae34e747a532a390f6",
+      "format": "Piper medium, ONNX 22050 Hz",
+      "path": "en_US-ryan-medium.onnx",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+      "bytes": 63221984,
+      "sha256": "33b53106e049f68a51f014e4fa10bf5a04e0f7d6668692dc05228cc4554c1d71"
+    },
+    {
+      "name": "rhasspy/piper-voices",
+      "revision": "6992629d6fdfcf57cbf19cae34e747a532a390f6",
+      "format": "Piper medium, ONNX 22050 Hz",
+      "path": "en_US-ryan-medium.onnx.json",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+      "bytes": 6382,
+      "sha256": "d29061675e660113d51f81650e922134d94cab750271f9ce2bcb05121f925a60"
+    },
+    {
+      "name": "rhasspy/piper-voices",
+      "revision": "6992629d6fdfcf57cbf19cae34e747a532a390f6",
+      "format": "Piper medium, ONNX 22050 Hz",
+      "path": "MODEL_CARD",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/en/en_US/ryan/medium/MODEL_CARD",
+      "bytes": 448,
+      "sha256": "3dcd92adffd6e36fcace3f0bdd1052bdf9d2489f82e45e7fb30f479c34d33608"
+    }
+  ]
+}

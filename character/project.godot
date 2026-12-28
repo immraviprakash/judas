@@ -1,0 +1,21 @@
+config_version=5
+[application]
+config/name="JUDAS"
+run/main_scene="res://studio.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/bg_color=Color(0.08, 0.07, 0.12, 1)
+boot_splash/show_image=false
+[display]
+window/size/viewport_width=1040
+window/size/viewport_height=720
+window/size/transparent=true
+window/per_pixel_transparency/allowed=true
+window/dpi/allow_hidpi=true
+window/vsync/vsync_mode=0
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0,0,0,0)
+viewport/transparent_background=true
+textures/default_filters/use_nearest_mipmap_filter=false
+[audio]
+driver/output_latency=35
